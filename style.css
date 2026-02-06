@@ -60,6 +60,10 @@ body {
   margin-bottom: 6px;
   list-style: none;
 }
+.sidebar p a{
+    text-decoration: none;
+    color:#e5e7eb;
+}
 
 .job-title {
   text-align: center;
@@ -117,8 +121,4 @@ section h3 {
   line-height: 1.7;
 }
 
-@media (max-width: 768px) {
-  .cv {
-    grid-template-columns: 1fr;
-  }
-}
+
